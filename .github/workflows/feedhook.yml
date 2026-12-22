@@ -1,0 +1,51 @@
+name: feedhook
+
+on:
+  schedule:
+    - cron: "*/20 * * * *"   # every 20 minutes
+  workflow_dispatch:
+    inputs:
+      preview:
+        description: "First run only: post the newest item of each feed so you can see it works"
+        type: boolean
+        default: true
+
+concurrency: feedhook
+
+permissions:
+  contents: read
+  actions: write   # only for the keepalive step below
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      # seen.json lives in the Actions cache, not in git, so runs never create commits.
+      - uses: actions/cache/restore@v4
+        with:
+          path: seen.json
+          key: seen-${{ github.run_id }}
+          restore-keys: seen-
+
+      - name: Post new items
+        run: python3 feedhook.py
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          FEEDHOOK_PREVIEW: ${{ inputs.preview && '1' || '' }}
+
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: seen.json
+          key: seen-${{ github.run_id }}
+
+      # GitHub pauses cron workflows in public repos after 60 days without activity.
+      # Re-enabling the workflow resets that timer, so the feed never goes quiet.
+      - name: Keepalive
+        if: github.event_name == 'schedule'
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/feedhook.yml/enable" --silent
+        env:
+          GH_TOKEN: ${{ github.token }}

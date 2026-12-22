@@ -1,0 +1,10 @@
+[
+  {"name": "Claude Status", "images": false, "url": "https://status.claude.com/history.rss", "color": "#E5484D", "icon": "🚨", "tag": "Claude down / incident"},
+  {"name": "Anthropic News", "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml", "color": "#D97757", "icon": "📣", "tag": "Anthropic"},
+  {"name": "Claude Blog", "url": "https://claude.com/blog/rss.xml", "color": "#D97757", "icon": "✳️", "tag": "Claude"},
+  {"name": "OpenAI News", "url": "https://openai.com/news/rss.xml", "color": "#10A37F", "icon": "🟢", "tag": "OpenAI"},
+  {"name": "Google AI Blog", "url": "https://blog.google/technology/ai/rss/", "color": "#4285F4", "icon": "🔵", "tag": "Google AI"},
+  {"name": "The Verge AI", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "color": "#5200FF", "icon": "📰", "tag": "AI news"},
+  {"name": "Hacker News", "url": "https://hnrss.org/frontpage?points=300", "color": "#FF6600", "icon": "🔥", "tag": "Trending tech"},
+  {"name": "GitHub Status", "images": false, "url": "https://www.githubstatus.com/history.rss", "color": "#8B949E", "icon": "🐙", "tag": "GitHub incident"}
+]

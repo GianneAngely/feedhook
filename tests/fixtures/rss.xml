@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<channel><title>Sample</title>
+<item><title>Older post</title><link>https://example.com/old</link><guid>old</guid>
+<pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate><description>&lt;p&gt;Hello &lt;b&gt;world&lt;/b&gt;&lt;/p&gt;</description></item>
+<item><title>Newer post</title><link>https://example.com/new</link><guid>new</guid>
+<pubDate>Tue, 22 Dec 2026 10:00:00 +0000</pubDate><description>Text</description>
+<media:content url="https://example.com/new.jpg" medium="image"/></item>
+</channel></rss>

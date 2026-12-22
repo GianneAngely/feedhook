@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Sample Atom</title>
+<entry><id>tag:example.com,2026:1</id><title>v1.2.3</title>
+<link rel="alternate" href="https://example.com/releases/v1.2.3"/>
+<updated>2026-12-22T05:55:07Z</updated>
+<content type="html">&lt;img src="https://example.com/shot.png"&gt; Release notes</content></entry>
+</feed>
