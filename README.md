@@ -6,7 +6,7 @@ feedhook watches RSS and Atom feeds and posts every new article to a Discord cha
 
 <p>
   <img src="docs/embed-image.png" width="380" alt="A Claude Blog article posted as a Discord embed with its cover image">
-  <img src="docs/embed-status.png" width="380" alt="Hacker News and GitHub Status items posted as Discord embeds">
+  <img src="docs/embed-status.png" width="380" alt="GitHub Status and Hacker News items posted as Discord embeds">
 </p>
 
 ## Why
