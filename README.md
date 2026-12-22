@@ -5,8 +5,8 @@
 feedhook watches RSS and Atom feeds and posts every new article to a Discord channel as a clean embed, with the article image. It runs free on GitHub Actions every 20 minutes. No server, no bot account, no database, no dependencies.
 
 <p>
-  <img src="docs/embed-image.png" width="420" alt="A Claude Blog article posted as a Discord embed with its cover image">
-  <img src="docs/embed-status.png" width="420" alt="Hacker News and GitHub Status items posted as Discord embeds">
+  <img src="docs/embed-image.png" width="380" alt="A Claude Blog article posted as a Discord embed with its cover image">
+  <img src="docs/embed-status.png" width="380" alt="Hacker News and GitHub Status items posted as Discord embeds">
 </p>
 
 ## Why
