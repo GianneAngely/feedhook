@@ -9,7 +9,7 @@ On the very first run (no seen.json) nothing is posted, so you never get a flood
 of old articles. Set FEEDHOOK_PREVIEW=1 to post the newest item of each feed on
 that first run instead, which is handy to check that everything works.
 
-Standard library only. Python 3.9+.
+Standard library only. Python 3.10+.
 """
 from __future__ import annotations
 

@@ -94,7 +94,7 @@ GitHub Actions (every 20 min)
 DISCORD_WEBHOOK_URL="https://discord.com/api/webhooks/..." python3 feedhook.py
 ```
 
-Python 3.9 or newer, standard library only. Tests:
+Python 3.10 or newer, standard library only. Tests:
 
 ```bash
 python3 -m unittest discover -s tests -t .
